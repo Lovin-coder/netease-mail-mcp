@@ -1,0 +1,9 @@
+{
+  "draft_by_default": true,
+  "max_batch": 5,
+  "min_interval_seconds": 15,
+  "max_per_hour": 10,
+  "max_per_day": 20,
+  "dedup_days": 7,
+  "confirmation_timeout_seconds": 120
+}

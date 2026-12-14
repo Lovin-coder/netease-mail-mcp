@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.bin
+*.sqlite*
+*.db
+*.db-*
+*.eml
+*.mbox
+*.pem
+*.key
+*.pfx
+.env*
+*.log
